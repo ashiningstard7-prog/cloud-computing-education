@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Cloud Services{% endblock %}
+
+{% block content %}
+<section class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="reveal">
+        <h1 class="text-4xl font-extrabold">Cloud Service Models</h1>
+        <p class="mt-3 text-slate-600 dark:text-slate-300">Hover or tap cards to explore IaaS, PaaS, and SaaS.</p>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <article class="interactive-card reveal">
+            <div class="card-front">
+                <i class="fa-solid fa-microchip text-2xl text-brandBlue"></i>
+                <h2 class="text-2xl font-bold mt-4">IaaS</h2>
+                <p class="mt-2 text-slate-600 dark:text-slate-300">Infrastructure as a Service</p>
+            </div>
+            <div class="card-back">
+                <p>Virtual machines, networking, and storage. Great for maximum control over your stack.</p>
+            </div>
+        </article>
+
+        <article class="interactive-card reveal">
+            <div class="card-front">
+                <i class="fa-solid fa-gears text-2xl text-brandPurple"></i>
+                <h2 class="text-2xl font-bold mt-4">PaaS</h2>
+                <p class="mt-2 text-slate-600 dark:text-slate-300">Platform as a Service</p>
+            </div>
+            <div class="card-back">
+                <p>Managed environment for building apps quickly without managing servers manually.</p>
+            </div>
+        </article>
+
+        <article class="interactive-card reveal">
+            <div class="card-front">
+                <i class="fa-solid fa-laptop-code text-2xl text-brandBlue"></i>
+                <h2 class="text-2xl font-bold mt-4">SaaS</h2>
+                <p class="mt-2 text-slate-600 dark:text-slate-300">Software as a Service</p>
+            </div>
+            <div class="card-back">
+                <p>Ready-to-use software delivered through the web, like email, CRM, and productivity tools.</p>
+            </div>
+        </article>
+    </div>
+</section>
+{% endblock %}

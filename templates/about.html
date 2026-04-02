@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}About Cloud Computing{% endblock %}
+
+{% block content %}
+<section class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="reveal">
+        <h1 class="text-4xl font-extrabold">About Cloud Computing</h1>
+        <p class="mt-4 text-lg text-slate-600 dark:text-slate-300 max-w-3xl">
+            Cloud computing means using internet-based services instead of running everything on your own computer or local server.
+            You can store files, run apps, and process data from anywhere. Businesses use cloud platforms to save costs, improve speed,
+            and launch products faster.
+        </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mt-10">
+        <article class="feature-card reveal">
+            <h2 class="text-2xl font-bold">Why It Matters</h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">
+                Teams no longer need expensive hardware upfront. They pay for what they use and expand only when needed.
+            </p>
+        </article>
+        <article class="feature-card reveal">
+            <h2 class="text-2xl font-bold">Everyday Examples</h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">
+                Streaming platforms, online backups, collaboration tools, and AI APIs are all powered by cloud technologies.
+            </p>
+        </article>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,111 @@
+/* Custom enhancements on top of Tailwind utility classes. */
+:root {
+    --glass-light: rgba(255, 255, 255, 0.72);
+    --glass-dark: rgba(15, 23, 42, 0.68);
+}
+
+.hero-gradient {
+    background: linear-gradient(120deg, #7dd3fc 0%, #38bdf8 55%, #0ea5e9 100%);
+}
+
+.feature-card {
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    border-radius: 1.1rem;
+    padding: 1.5rem;
+    background: var(--glass-light);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.dark .feature-card {
+    background: var(--glass-dark);
+    border-color: rgba(148, 163, 184, 0.16);
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 30px rgba(14, 165, 233, 0.2);
+    border-color: rgba(56, 189, 248, 0.6);
+}
+
+.input-field {
+    width: 100%;
+    border: 1px solid rgba(148, 163, 184, 0.45);
+    border-radius: 0.9rem;
+    padding: 0.8rem 1rem;
+    background: rgba(248, 250, 252, 0.75);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.dark .input-field {
+    background: rgba(15, 23, 42, 0.75);
+    color: #e2e8f0;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 560ms ease, transform 560ms ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Flip cards for services page interactions. */
+.interactive-card {
+    position: relative;
+    min-height: 220px;
+    perspective: 1200px;
+    cursor: pointer;
+}
+
+.interactive-card .card-front,
+.interactive-card .card-back {
+    position: absolute;
+    inset: 0;
+    border-radius: 1.1rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    backface-visibility: hidden;
+    transition: transform 500ms ease;
+    background: var(--glass-light);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.dark .interactive-card .card-front,
+.dark .interactive-card .card-back {
+    background: var(--glass-dark);
+    border-color: rgba(148, 163, 184, 0.16);
+}
+
+.interactive-card .card-back {
+    transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.interactive-card:hover .card-front,
+.interactive-card.active .card-front {
+    transform: rotateY(180deg);
+}
+
+.interactive-card:hover .card-back,
+.interactive-card.active .card-back {
+    transform: rotateY(360deg);
+}
+
+@media (max-width: 768px) {
+    .interactive-card {
+        min-height: 190px;
+    }
+}
